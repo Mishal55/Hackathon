@@ -17,7 +17,6 @@ const config: Config = {
   organizationName: 'facebook',
   projectName: 'docusaurus',
 
-  // IMPORTANT FIX
   onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
@@ -36,7 +35,6 @@ const config: Config = {
             'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
 
-        // BLOG DISABLED
         blog: false,
 
         theme: {
@@ -64,7 +62,7 @@ const config: Config = {
           position: 'left',
           label: 'Tutorial',
         },
-        // BLOG REMOVED FROM NAVBAR
+        // Blog removed
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',
@@ -105,7 +103,7 @@ const config: Config = {
         {
           title: 'More',
           items: [
-            // BLOG REMOVED FROM FOOTER
+            // Blog removed
             {
               label: 'GitHub',
               href: 'https://github.com/facebook/docusaurus',
